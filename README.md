@@ -1,8 +1,8 @@
 ![Fakimun — Open-source apps for Android TV](gorseller/kapak.png)
 
-I build small, fast, ad-free apps for Android TV boxes, with a focus on modest hardware and being easy to use from the couch. Everything here is open source under GPL-3.0 and available in English and Turkish.
+I build small, fast, ad-free apps for Android TV boxes, with a focus on modest hardware and being easy to use from the couch. There is also a Windows app. Everything here is open source under GPL-3.0; the TV apps are available in English and Turkish.
 
-*Android TV kutuları için küçük, hızlı ve reklamsız uygulamalar geliştiriyorum. Hepsi açık kaynak (GPL-3.0), Türkçe ve İngilizce.*
+*Android TV kutuları için küçük, hızlı ve reklamsız uygulamalar geliştiriyorum. Bir de Windows programı var. Hepsi açık kaynak (GPL-3.0); TV uygulamaları Türkçe ve İngilizce.*
 
 ## Projects · Projeler
 
@@ -41,6 +41,18 @@ A light, ad-free home screen for Android TV boxes, written without third-party l
 `Java · about 45 KB`
 
 <a href="https://github.com/Fakimun/sade-launcher"><img src="https://raw.githubusercontent.com/Fakimun/sade-launcher/main/ekran-goruntuleri/ana-ekran.png" alt="Sade Launcher" width="640"></a>
+
+### [Video Yakala (Windows)](https://github.com/Fakimun/video-yakala-windows)
+
+[![Release](https://img.shields.io/github/v/release/Fakimun/video-yakala-windows?label=release&color=8b5cf6)](https://github.com/Fakimun/video-yakala-windows/releases/latest) ![License](https://img.shields.io/badge/license-GPL--3.0-4f7bff)
+
+Catches the video on a web page and plays it in a clean, ad-free window. A single file, no installation. Turkish interface.
+
+*Web sayfasındaki videoyu yakalar, reklamsız ve sade bir pencerede oynatır. Tek dosya, kurulum gerekmez.*
+
+`C# · WinForms · WebView2`
+
+<a href="https://github.com/Fakimun/video-yakala-windows"><img src="https://raw.githubusercontent.com/Fakimun/video-yakala-windows/main/ekran-goruntuleri/ana-sayfa.png" alt="Video Yakala (Windows)" width="640"></a>
 
 ## Feedback · Geri bildirim
 
